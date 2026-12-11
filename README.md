@@ -6,22 +6,20 @@ Pour personnaliser ce profil :
 - tu peux supprimer cette note après tes modifications.
 -->
 
-# Salut, moi c’est Wunder420
+# Salut, moi c’est Wunnder
 
-**Étudiant en cybersécurité** · J’apprends en construisant des projets.
+**Étudiant en cybersécurité** · Addict a l'apprentissage et a faire des projets random
 
-Je découvre le développement web et je progresse en PHP, JavaScript et bases de données. J’aime comprendre comment les choses fonctionnent, puis les mettre en pratique dans de petits projets.
+Je découvre le développement en géléral mais je travail sur plusieurs projet qui sont repertorier sur mon github ! Je suis ouvert a tout conseil je suis la pour progresser au maximum ! 
 
 ## En ce moment
 
 - J’apprends PHP et les bases du développement web.
-- Je travaille sur des projets personnels pour pratiquer.
-- Je m’intéresse à la cybersécurité et à la façon de créer des applications plus sûres.
-
+- Je travaille sur un site pour mon BDE et sur Un drone FPV
+- Je m’intéresse à la cybersécurité et au HARDWARE !
 ## Quelques projets
 
-- [Application BDE](https://github.com/Wunder420/APPLI-BDE-IPSSI) — application de gestion pour la vie étudiante, encore en cours de développement.
-- [Évaluation PHP](https://github.com/Wunder420/EVAL-PHP-) — exercices et projet PHP réalisés pendant ma formation.
+- [Application BDE](https://github.com/Wunder420/APPLI-BDE-IPSSI) — application de gestion pour la vie étudiante, encore en cours de développement.S
 
 ## Technologies que je pratique
 
